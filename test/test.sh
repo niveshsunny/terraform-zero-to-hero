@@ -1,2 +1,3 @@
 test
-tstts
+tsttsi
+SECRET: 'fsdfsfdfs'
